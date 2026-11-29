@@ -159,6 +159,19 @@ booking-service/               SOAP booking service and JPA persistence
 gateway/                       REST/SSE API, browser UI, and gateway tests
 docker-compose.yml             Full-stack local environment
 ```
+## Performance
+
+| Endpoint | Requests | Avg | p95 | Max |
+|---|---|---|---|---|
+| GET /api/flights | 100 | 8.9 ms | 10.9 ms | 30.5 ms |
+
+Measured with `curl.exe` on one machine (Windows 10, Intel Core i5-8250U, 16 GB RAM, SSD, Docker): 100 sequential requests after 10 warm-up requests. These are local latency numbers from a single client, not a throughput test.
+## Results
+
+| Metric | Result | Setup |
+|---|---|---|
+| Speed | 19.2 FPS average (4,141 frames in 215.5 s) | Live IP Webcam stream over Wi-Fi, 640x480 processing, CPU only (Intel Core i5-8250U, 16 GB RAM) |
+| Counting accuracy | XX of XX crossings counted correctly (XX%) | Manual ground truth from the same run |
 ## Run it
 
 ## Demo
