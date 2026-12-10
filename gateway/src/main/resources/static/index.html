@@ -30,7 +30,7 @@
       <a href="#track" data-i18n="nav.track">Live</a>
       <a href="#board" data-i18n="nav.board">Flights</a>
       <a href="#tickets" data-i18n="nav.tickets">Tickets</a>
-      <a href="#admin" data-i18n="nav.admin">Console</a>
+      <a href="#admin" data-i18n="nav.admin">Staff</a>
     </nav>
     <div class="head-tools">
       <button type="button" class="theme-btn" id="themeBtn" aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false">
@@ -64,7 +64,7 @@
         <form class="planner" id="planner">
           <div class="planner-head">
             <h2 data-i18n="planner.title">Plan a flight</h2>
-            <span class="planner-badge" data-i18n="planner.badge">9 routes</span>
+            <span class="planner-badge" id="plannerBadge"></span>
           </div>
           <label class="field">
             <span data-i18n="planner.from">From</span>
@@ -89,7 +89,7 @@
         <span class="sec-num">01</span>
         <div class="sec-title">
           <h2 data-i18n="track.title">Live operations</h2>
-          <p data-i18n="track.note">gRPC streams one frame per second per aircraft; the gateway fans it out over SSE.</p>
+          <p data-i18n="track.note">Every plane on this map moves in real time — no need to refresh.</p>
         </div>
       </div>
 
@@ -114,20 +114,20 @@
           </div>
 
           <div class="gauges">
-            <div class="gauge"><b id="pAlt">0</b><span data-i18n="gauge.alt">Altitude, ft</span></div>
-            <div class="gauge"><b id="pSpd">0</b><span data-i18n="gauge.spd">Speed, kts</span></div>
-            <div class="gauge"><b id="pHdg">0</b><span data-i18n="gauge.hdg">Heading</span></div>
-            <div class="gauge"><b id="pEta">0</b><span data-i18n="gauge.eta">Arrives in</span></div>
+            <div class="gauge"><b id="pAlt">—</b><span data-i18n="gauge.alt">Height, ft</span></div>
+            <div class="gauge"><b id="pSpd">—</b><span data-i18n="gauge.spd">Speed, knots</span></div>
+            <div class="gauge"><b id="pHdg">—</b><span data-i18n="gauge.hdg">Direction</span></div>
+            <div class="gauge"><b id="pEta">—</b><span data-i18n="gauge.eta">Arrives in</span></div>
           </div>
 
           <dl class="micro">
             <div><dt data-i18n="micro.wind">Wind</dt><dd id="pWind">—</dd></div>
             <div><dt data-i18n="micro.temp">Outside</dt><dd id="pTemp">—</dd></div>
             <div><dt data-i18n="micro.fuel">Fuel</dt><dd id="pFuel">—</dd></div>
-            <div><dt data-i18n="micro.vs">Vertical</dt><dd id="pVs">—</dd></div>
+            <div><dt data-i18n="micro.vs">Climb</dt><dd id="pVs">—</dd></div>
           </dl>
 
-          <div class="trip"><span id="pBar"></span></div>
+          <div class="trip" aria-hidden="true"><span id="pBar"></span></div>
 
           <div class="inspect-actions">
             <button class="btn primary" id="pBook" type="button" data-i18n="inspect.book">Book this flight</button>
@@ -150,12 +150,13 @@
         <span class="sec-num">02</span>
         <div class="sec-title">
           <h2 data-i18n="board.title">Departures</h2>
-          <p data-i18n="board.note">Fares shown are Economy base. Cabins and seats are priced by the booking service.</p>
+          <p data-i18n="board.note">Prices shown are Economy. Business and First cost more, and a few seats have a small extra fee.</p>
         </div>
         <div class="board-tools">
           <input class="search" id="boardSearch" type="search" autocomplete="off"
-                 data-i18n-ph="board.search" placeholder="Search flight, city or gate…">
-          <span class="result-count" id="boardCount"></span>
+                 data-i18n-ph="board.search" data-i18n-aria="board.search"
+                 placeholder="Search flight, city or gate…" aria-label="Search flight, city or gate…">
+          <span class="result-count" id="boardCount" aria-live="polite"></span>
         </div>
       </div>
 
@@ -170,7 +171,7 @@
         <span class="sec-num">03</span>
         <div class="sec-title">
           <h2 data-i18n="tickets.title">My tickets</h2>
-          <p data-i18n="tickets.note">Tickets are stored by the SOAP booking service and remembered on this device.</p>
+          <p data-i18n="tickets.note">Your tickets are saved on this device, so you can come back to them any time.</p>
         </div>
       </div>
       <div class="tickets" id="ticketList"></div>
@@ -180,19 +181,19 @@
       <div class="sec-head">
         <span class="sec-num">04</span>
         <div class="sec-title">
-          <h2 data-i18n="admin.title">Operations console</h2>
-          <p data-i18n="admin.note">Protected by Spring Security. The token is a signed JWT.</p>
+          <h2 data-i18n="admin.title">Staff area</h2>
+          <p data-i18n="admin.note">For SkyPort staff only.</p>
         </div>
       </div>
 
       <div class="console">
         <div class="console-copy">
           <h3 data-i18n="admin.cardTitle">Ground staff</h3>
-          <p data-i18n="admin.cardNote">Sign in to see live fleet numbers from the gRPC service and revenue from the SOAP service.</p>
+          <p data-i18n="admin.cardNote">Sign in to see how the fleet is doing and how tickets are selling.</p>
           <ul class="console-list">
-            <li data-i18n="admin.point1">Fleet altitude, speed and phase — gRPC FleetStats</li>
-            <li data-i18n="admin.point2">Bookings, check-ins and revenue — SOAP GetStats</li>
-            <li data-i18n="admin.point3">Role-based access with a one-hour JWT</li>
+            <li data-i18n="admin.point1">How many planes are in the air, and where</li>
+            <li data-i18n="admin.point2">Tickets sold, check-ins and money taken</li>
+            <li data-i18n="admin.point3">You are signed out automatically after one hour</li>
           </ul>
         </div>
 
@@ -208,7 +209,7 @@
             </label>
             <button class="btn primary wide" type="submit" data-i18n="admin.login">Sign in</button>
             <p class="form-error" id="adminError" role="alert" hidden></p>
-            <p class="admin-hint" data-i18n="admin.hint">Default user admin. Set ADMIN_PASSWORD and JWT_SECRET in docker-compose.</p>
+            <p class="admin-hint" data-i18n="admin.hint">Demo login: admin / skyport-admin</p>
           </form>
 
           <div class="admin-panel" id="adminPanel" hidden>
@@ -224,7 +225,7 @@
     </section>
   </main>
 
-  <footer class="foot" data-i18n="footer.note">SkyPort is a demo. Flights are simulated; bookings persist in PostgreSQL.</footer>
+  <footer class="foot" data-i18n="footer.note">SkyPort is a demo. Flights are simulated and bookings are saved.</footer>
 
   <dialog id="bookDialog" aria-labelledby="bkTitle">
     <form id="bookForm" method="dialog">
@@ -234,16 +235,16 @@
           <h3 id="bkTitle" data-i18n="dlg.title">Book a seat</h3>
           <p id="bkRoute" dir="ltr"></p>
         </div>
-        <button type="button" class="x" id="bkClose" aria-label="Close">&times;</button>
+        <button type="button" class="x" id="bkClose" aria-label="Close" data-i18n-aria="btn.close">&times;</button>
       </header>
 
-      <div class="steps" id="bkSteps"></div>
+      <div class="steps" id="bkSteps" aria-live="polite"></div>
 
       <div class="dlg-body">
         <div class="step-panel" data-step="1">
           <label class="field">
             <span data-i18n="dlg.name">Passenger name</span>
-            <input id="bkName" autocomplete="name" required data-i18n-ph="dlg.namePh" placeholder="As on your passport">
+            <input id="bkName" autocomplete="name" autofocus required data-i18n-ph="dlg.namePh" placeholder="As on your passport">
           </label>
           <label class="field">
             <span data-i18n="dlg.email">Email</span>
@@ -297,7 +298,7 @@
           <h3 id="ciTitle" data-i18n="checkin.title">Check in</h3>
           <p id="ciRoute" dir="ltr"></p>
         </div>
-        <button type="button" class="x" id="ciClose" aria-label="Close">&times;</button>
+        <button type="button" class="x" id="ciClose" aria-label="Close" data-i18n-aria="btn.close">&times;</button>
       </header>
       <div class="dlg-body">
         <div class="seatmap" id="ciSeatMap"></div>
@@ -313,7 +314,7 @@
         <span class="dlg-total" id="ciSeat"></span>
         <div class="dlg-btns">
           <button type="button" class="btn ghost" id="ciCancel" data-i18n="btn.cancel">Cancel</button>
-          <button type="submit" class="btn primary" data-i18n="checkin.confirm">Confirm check-in</button>
+          <button type="submit" class="btn primary" id="ciSubmit" data-i18n="checkin.confirm">Confirm check-in</button>
         </div>
       </footer>
     </form>

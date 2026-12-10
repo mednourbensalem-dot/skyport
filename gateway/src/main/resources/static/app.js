@@ -24,7 +24,7 @@ const I18N = {
     "hero.title": "Flights over the Mediterranean, tracked second by second.",
     "hero.sub": "Watch the SkyPort fleet move in real time, compare cabins, choose your seat and check in — all from one page.",
     "hero.airborne": "Airborne now", "hero.alt": "Average altitude", "hero.seats": "Seats available", "hero.onTime": "On-time average",
-    "planner.title": "Plan a flight", "planner.badge": "9 routes",
+    "planner.title": "Plan a flight", "planner.badge": "{n} routes",
     "planner.from": "From", "planner.to": "To", "planner.cabin": "Cabin",
     "planner.search": "Search flights", "planner.any": "Any destination",
     "planner.note": "{n} of {total} flights match.",
@@ -75,12 +75,13 @@ const I18N = {
     "dlg.route": "Route", "dlg.passenger": "Passenger", "dlg.base": "Base fare",
     "dlg.taxes": "Taxes", "dlg.fees": "Seat & service fees", "dlg.total": "Total",
     "dlg.seatChosen": "Seat {seat}", "dlg.auto": "Assigned at check-in",
+    "dlg.invalid": "Enter the passenger name and a valid email.",
     "legend.free": "Free", "legend.taken": "Taken", "legend.picked": "Selected", "legend.plus": "Extra fee",
     "checkin.kicker": "Boarding", "checkin.title": "Check in",
     "checkin.hint": "Choose a free seat or keep your current one.",
     "checkin.confirm": "Confirm check-in", "checkin.note": "Seat {seat} selected.",
     "btn.book": "Book", "btn.back": "Back", "btn.cancel": "Cancel", "btn.continue": "Continue",
-    "btn.confirm": "Confirm booking", "btn.booking": "Booking…", "btn.loading": "Loading…",
+    "btn.confirm": "Confirm booking", "btn.booking": "Booking…", "btn.loading": "Loading…", "btn.close": "Close",
     "seat.none": "No seats left in this cabin.",
     "cls.ECONOMY": "Economy", "cls.BUSINESS": "Business", "cls.FIRST": "First",
     "toast.booked": "Seat {seat} booked — reference {ref}.",
@@ -104,7 +105,7 @@ const I18N = {
     "hero.title": "Les vols au-dessus de la Méditerranée, suivis seconde par seconde.",
     "hero.sub": "Suivez la flotte SkyPort en temps réel, comparez les cabines, choisissez votre siège et enregistrez-vous — sur une seule page.",
     "hero.airborne": "En vol", "hero.alt": "Altitude moyenne", "hero.seats": "Sièges libres", "hero.onTime": "Ponctualité moyenne",
-    "planner.title": "Planifier un vol", "planner.badge": "9 routes",
+    "planner.title": "Planifier un vol", "planner.badge": "{n} routes",
     "planner.from": "Départ", "planner.to": "Destination", "planner.cabin": "Cabine",
     "planner.search": "Rechercher des vols", "planner.any": "Toutes les destinations",
     "planner.note": "{n} vols sur {total} correspondent.",
@@ -155,12 +156,13 @@ const I18N = {
     "dlg.route": "Trajet", "dlg.passenger": "Passager", "dlg.base": "Tarif de base",
     "dlg.taxes": "Taxes", "dlg.fees": "Frais de siège et service", "dlg.total": "Total",
     "dlg.seatChosen": "Siège {seat}", "dlg.auto": "Attribué à l'enregistrement",
+    "dlg.invalid": "Saisissez le nom du passager et un e-mail valide.",
     "legend.free": "Libre", "legend.taken": "Occupé", "legend.picked": "Choisi", "legend.plus": "Supplément",
     "checkin.kicker": "Embarquement", "checkin.title": "Enregistrement",
     "checkin.hint": "Choisissez un siège libre ou gardez le vôtre.",
     "checkin.confirm": "Confirmer l'enregistrement", "checkin.note": "Siège {seat} sélectionné.",
     "btn.book": "Réserver", "btn.back": "Retour", "btn.cancel": "Annuler", "btn.continue": "Continuer",
-    "btn.confirm": "Confirmer la réservation", "btn.booking": "Réservation…", "btn.loading": "Chargement…",
+    "btn.confirm": "Confirmer la réservation", "btn.booking": "Réservation…", "btn.loading": "Chargement…", "btn.close": "Fermer",
     "seat.none": "Plus de sièges dans cette cabine.",
     "cls.ECONOMY": "Économie", "cls.BUSINESS": "Business", "cls.FIRST": "Première",
     "toast.booked": "Siège {seat} réservé — référence {ref}.",
@@ -184,7 +186,7 @@ const I18N = {
     "hero.title": "رحلات فوق البحر الأبيض المتوسط، تُتابع ثانية بثانية.",
     "hero.sub": "تابع أسطول سكايبورت لحظيًا، وقارن الدرجات، واختر مقعدك، وسجّل وصولك — من صفحة واحدة.",
     "hero.airborne": "في الجو الآن", "hero.alt": "متوسط الارتفاع", "hero.seats": "مقاعد متاحة", "hero.onTime": "متوسط الانتظام",
-    "planner.title": "خطط لرحلة", "planner.badge": "9 مسارات",
+    "planner.title": "خطط لرحلة", "planner.badge": "المسارات: {n}",
     "planner.from": "من", "planner.to": "إلى", "planner.cabin": "الدرجة",
     "planner.search": "ابحث عن رحلات", "planner.any": "كل الوجهات",
     "planner.note": "{n} من {total} رحلة مطابقة.",
@@ -235,12 +237,13 @@ const I18N = {
     "dlg.route": "المسار", "dlg.passenger": "الراكب", "dlg.base": "السعر الأساسي",
     "dlg.taxes": "الضرائب", "dlg.fees": "رسوم المقعد والخدمة", "dlg.total": "الإجمالي",
     "dlg.seatChosen": "المقعد {seat}", "dlg.auto": "يُحدد عند التسجيل",
+    "dlg.invalid": "أدخل اسم الراكب وبريدًا إلكترونيًا صالحًا.",
     "legend.free": "متاح", "legend.taken": "محجوز", "legend.picked": "مختار", "legend.plus": "رسم إضافي",
     "checkin.kicker": "الصعود", "checkin.title": "تسجيل الوصول",
     "checkin.hint": "اختر مقعدًا متاحًا أو أبقِ مقعدك.",
     "checkin.confirm": "تأكيد التسجيل", "checkin.note": "تم اختيار المقعد {seat}.",
     "btn.book": "احجز", "btn.back": "رجوع", "btn.cancel": "إلغاء", "btn.continue": "متابعة",
-    "btn.confirm": "تأكيد الحجز", "btn.booking": "جارٍ الحجز…", "btn.loading": "جارٍ التحميل…",
+    "btn.confirm": "تأكيد الحجز", "btn.booking": "جارٍ الحجز…", "btn.loading": "جارٍ التحميل…", "btn.close": "إغلاق",
     "seat.none": "لا مقاعد متاحة في هذه الدرجة.",
     "cls.ECONOMY": "اقتصادية", "cls.BUSINESS": "أعمال", "cls.FIRST": "أولى",
     "toast.booked": "تم حجز المقعد {seat} — المرجع {ref}.",
@@ -385,6 +388,7 @@ function applyI18n() {
   if (liveLabel) liveLabel.textContent = t("status." + state.liveStatus);
 
   renderCabins();
+  renderRouteBadge();
   renderPhaseChips();
   renderBoard();
   if (state.ticketsLoaded) renderTickets();
@@ -405,6 +409,7 @@ function applyI18n() {
 
 /* ---------- map ---------- */
 let map;
+let mapLayer = null;
 const routeLines = {};
 const planeMarkers = {};
 const TUN = [36.851, 10.227];
@@ -428,20 +433,29 @@ function initMap() {
 
 function renderMap() {
   if (!map) return;
+  /* boot() retries after a failed load; clear the previous drawing so airports,
+     routes and planes are not stacked twice on the map. */
+  if (mapLayer) mapLayer.clearLayers();
+  else mapLayer = L.layerGroup().addTo(map);
+  Object.keys(routeLines).forEach(key => delete routeLines[key]);
+  Object.keys(planeMarkers).forEach(key => delete planeMarkers[key]);
+
   L.circleMarker(TUN, { radius: 7, color: "#B11226", weight: 2, fillColor: "#B11226", fillOpacity: 1 })
-    .addTo(map)
+    .addTo(mapLayer)
     .bindTooltip("TUN · Tunis", { permanent: true, direction: "right", className: "airport-tip hub-tip", offset: [6, 0] });
 
   const bounds = L.latLngBounds([TUN]);
   state.flights.forEach(f => {
     L.circleMarker([f.destLat, f.destLon], { radius: 5, color: "#C9A227", weight: 2, fillColor: "#fff", fillOpacity: 1 })
-      .addTo(map)
-      .bindTooltip(`${f.destination} · ${f.destinationCity}`, { permanent: true, direction: "right", className: "airport-tip", offset: [6, 0] });
+      .addTo(mapLayer)
+      .bindTooltip(`${esc(f.destination)} · ${esc(f.destinationCity)}`, { permanent: true, direction: "right", className: "airport-tip", offset: [6, 0] });
     routeLines[f.flightNumber] = L.polyline(
       [[f.originLat, f.originLon], [f.destLat, f.destLon]],
       { color: "#C9A227", weight: 1.5, dashArray: "2 6", opacity: .6 }
-    ).addTo(map);
-    planeMarkers[f.flightNumber] = L.marker([f.originLat, f.originLon], { icon: planeIcon(0, false), zIndexOffset: 1000 }).addTo(map);
+    ).addTo(mapLayer);
+    planeMarkers[f.flightNumber] = L.marker([f.originLat, f.originLon], {
+      icon: planeIcon(0, false), zIndexOffset: 1000, title: f.flightNumber, keyboard: true
+    }).addTo(mapLayer);
     planeMarkers[f.flightNumber].on("click", () => select(f.flightNumber));
     bounds.extend([f.destLat, f.destLon]);
   });
@@ -619,6 +633,14 @@ function populatePlanner(preserve) {
   if (keepTo) to.value = keepTo;
 }
 
+/* Counts real origin → destination pairs instead of a hard-coded "9 routes". */
+function renderRouteBadge() {
+  const badge = $("#plannerBadge");
+  if (!badge) return;
+  const routes = new Set(state.flights.map(f => f.origin + "-" + f.destination)).size;
+  badge.textContent = routes ? tr("planner.badge", { n: routes }) : "";
+}
+
 function renderCabins() {
   const box = $("#plannerCabins");
   if (!box) return;
@@ -738,7 +760,7 @@ function seatMapHtml(mapData, selected) {
       const classes = ["seat", seat.taken ? "taken" : "", picked ? "picked" : "", Number(seat.extra) > 0 ? "plus" : ""]
         .filter(Boolean).join(" ");
       const extra = Number(seat.extra) > 0 ? ` · +${money(seat.extra, 0)}` : "";
-      return `<button type="button" class="${classes}" data-seat="${seat.number}" aria-label="${seat.number}${extra}"
+      return `<button type="button" class="${classes}" data-seat="${seat.number}" aria-label="${seat.number}${extra}" aria-pressed="${picked}"
         title="${seat.number}${extra}" ${seat.taken && !picked ? "disabled" : ""}>${c}</button>`;
     }).join("");
     return `<div class="seat-row"><span class="rownum">${row}</span>${cells}</div>`;
@@ -972,7 +994,7 @@ function logoutAdmin() {
   $("#adminPanel").hidden = true;
 }
 
-async function loadAdmin() {
+async function loadAdmin(silent = false) {
   if (!state.admin.token) return;
   try {
     state.admin.stats = await api("/api/admin/stats", {
@@ -984,7 +1006,7 @@ async function loadAdmin() {
       logoutAdmin();
       $("#adminError").textContent = t("admin.invalid");
       $("#adminError").hidden = false;
-    } else {
+    } else if (!silent) {
       toast(error.message);
     }
   }
@@ -1180,6 +1202,21 @@ function downloadTicket(ticket) {
   doc.save(`SkyPort-Ticket-${ticket.reference}.pdf`);
 }
 
+/* ---------- booking validation ---------- */
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+/* Returns true when step 1 is filled in; otherwise shows the error on step 1. */
+function passengerValid() {
+  const name = $("#bkName").value.trim();
+  const email = $("#bkEmail").value.trim();
+  if (name && EMAIL_RE.test(email)) return true;
+  if (state.booking && state.booking.step !== 1) goStep(1);
+  $("#bkError").textContent = t("dlg.invalid");
+  $("#bkError").hidden = false;
+  (name ? $("#bkEmail") : $("#bkName")).focus();
+  return false;
+}
+
 /* ---------- events ---------- */
 function bindEvents() {
   $("#planner").addEventListener("submit", event => {
@@ -1229,9 +1266,12 @@ function bindEvents() {
   });
 
   $("#boardRows").addEventListener("keydown", event => {
-    if (event.key !== "Enter") return;
+    if (event.key !== "Enter" && event.key !== " ") return;
+    if (event.target.closest("button")) return; /* let the Book button work normally */
     const row = event.target.closest(".flight-row");
-    if (row) select(row.dataset.no);
+    if (!row) return;
+    event.preventDefault();
+    select(row.dataset.no);
   });
 
   $("#pBook").addEventListener("click", () => { if (state.selected) openBooking(state.selected); });
@@ -1254,15 +1294,7 @@ function bindEvents() {
   $("#bkNext").addEventListener("click", () => {
     const booking = state.booking;
     if (!booking) return;
-    if (booking.step === 1) {
-      const name = $("#bkName").value.trim();
-      const email = $("#bkEmail").value.trim();
-      if (!name || !email.includes("@")) {
-        $("#bkError").textContent = "Enter the passenger name and a valid email.";
-        $("#bkError").hidden = false;
-        return;
-      }
-    }
+    if (booking.step === 1 && !passengerValid()) return;
     goStep(Math.min(3, booking.step + 1));
   });
 
@@ -1277,7 +1309,8 @@ function bindEvents() {
     state.booking.seat = "";
     state.booking.seatMap = null;
     renderBookingCabins();
-    loadSeatMap();
+    /* the seat map is only visible on step 2; it is loaded when the user gets there */
+    if (state.booking.step === 2) loadSeatMap();
     if (state.booking.quote) refreshQuote();
   });
 
@@ -1293,19 +1326,17 @@ function bindEvents() {
     event.preventDefault();
     const booking = state.booking;
     if (!booking) return;
+    /* Pressing Enter in a field submits the form: check step 1 before moving on,
+       so Enter can no longer skip the name/email check. */
+    if (!passengerValid()) return;
     if (booking.step !== 3) {
       goStep(Math.min(3, booking.step + 1));
       return;
     }
     const name = $("#bkName").value.trim();
     const email = $("#bkEmail").value.trim();
-    if (!name || !email.includes("@")) {
-      goStep(1);
-      $("#bkError").textContent = "Enter the passenger name and a valid email.";
-      $("#bkError").hidden = false;
-      return;
-    }
     const button = $("#bkSubmit");
+    if (button.disabled) return;
     button.disabled = true;
     button.textContent = t("btn.booking");
     try {
@@ -1323,13 +1354,18 @@ function bindEvents() {
       localStorage.setItem(EMAIL_KEY, email);
       saveRef(bookingResult.reference);
       $("#bookDialog").close();
-      toast(tr("toast.booked", { seat: bookingResult.seat, ref: bookingResult.reference }));
+      toast(tr("toast.booked", { seat: bookingResult.seat || "—", ref: bookingResult.reference }));
       await loadTickets();
       $("#tickets").scrollIntoView({ behavior: "smooth" });
     } catch (error) {
+      /* Booking is only sent from step 3. If the seat was taken meanwhile,
+         go back to the seat step (which reloads the map) and keep the message. */
+      if (/seat/i.test(error.message)) {
+        booking.seat = "";
+        goStep(2);
+      }
       $("#bkError").textContent = error.message;
       $("#bkError").hidden = false;
-      if (booking.step === 2 && /seat/i.test(error.message)) loadSeatMap();
     } finally {
       button.disabled = false;
       button.textContent = t("btn.confirm");
@@ -1364,22 +1400,31 @@ function bindEvents() {
     event.preventDefault();
     const checkin = state.checkin;
     if (!checkin) return;
+    const button = $("#ciSubmit");
+    if (button && button.disabled) return; /* no double check-in on a double click */
+    if (button) button.disabled = true;
+    $("#ciError").hidden = true;
     try {
       const result = await api(`/api/bookings/${encodeURIComponent(checkin.ticket.reference)}/checkin`, {
         method: "POST",
         body: JSON.stringify({ seat: checkin.seat || "" })
       });
       $("#seatDialog").close();
-      toast(tr("toast.checkedin", { group: result.boardingGroup }));
+      toast(tr("toast.checkedin", { group: (result && result.boardingGroup) || "—" }));
       await loadTickets();
     } catch (error) {
       $("#ciError").textContent = error.message;
       $("#ciError").hidden = false;
+    } finally {
+      if (button) button.disabled = false;
     }
   });
 
   $("#adminLogin").addEventListener("submit", async event => {
     event.preventDefault();
+    const button = $("#adminLogin button[type=submit]");
+    if (button.disabled) return;
+    button.disabled = true;
     $("#adminError").hidden = true;
     try {
       const result = await api("/api/auth/login", {
@@ -1396,7 +1441,17 @@ function bindEvents() {
     } catch (error) {
       $("#adminError").textContent = error.status === 401 ? t("admin.invalid") : error.message;
       $("#adminError").hidden = false;
+    } finally {
+      button.disabled = false;
     }
+  });
+
+  /* Clicking the dark area around a dialog closes it, like the × button. */
+  ["#bookDialog", "#seatDialog"].forEach(sel => {
+    const dialog = $(sel);
+    dialog.addEventListener("click", event => {
+      if (event.target === dialog) dialog.close();
+    });
   });
 
   $("#adminLogout").addEventListener("click", () => {
@@ -1411,6 +1466,7 @@ async function boot() {
     const catalog = await api("/api/flights");
     state.flights = catalog.flights || [];
     populatePlanner(false);
+    renderRouteBadge();
     renderMap();
     renderBoard();
     if (state.flights.length) select(state.flights[0].flightNumber);
@@ -1426,7 +1482,12 @@ async function boot() {
   connectFeed();
   loadFeed();
   loadStats();
-  setInterval(loadStats, 15000);
+  /* Every 15 s: refresh the hero numbers and, when staff are signed in, the
+     console figures too (quietly, so a brief outage doesn't spam toasts). */
+  setInterval(() => {
+    loadStats();
+    if (state.admin.token) loadAdmin(true);
+  }, 15000);
   loadTickets();
   if (state.admin.token) {
     showAdminPanel();
